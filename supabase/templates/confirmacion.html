@@ -1,0 +1,13 @@
+<div style="background:#f4ecd6;padding:32px;font-family:Georgia,serif;color:#1f4d2b">
+  <h1 style="margin:0 0 12px;font-size:28px">Club del Cartón</h1>
+  <p>¡Hola! Ya casi tenés tu lugar en la mesa.</p>
+  <p>Confirmá tu email tocando este botón:</p>
+  <p>
+    <a
+      href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email&next=/partidas"
+      style="display:inline-block;background:#1f4d2b;color:#f4ecd6;padding:12px 20px;border-radius:999px;text-decoration:none"
+      >Confirmar mi cuenta</a
+    >
+  </p>
+  <p style="font-size:13px">Si no creaste una cuenta, ignorá este mensaje.</p>
+</div>
